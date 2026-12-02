@@ -11,7 +11,7 @@ Faça os [pré-requisitos](pre-requisitos.md) ([PDF](pre-requisitos.pdf)). Leva 
 | Arquivo | Para quê |
 |---|---|
 | [exercicios.md](exercicios.md) | Os passos do hands-on: Juice Shop e Semgrep |
-| [ficha-falhas.md](ficha-falhas.md) | A dupla preenche e envia no canal do workshop |
+| [ficha-falhas.md](ficha-falhas.md) | A dupla preenche e entrega por Pull Request no repo privado do sandbox (passos no fim do `exercicios.md`) |
 | [checklist-refinamento.md](checklist-refinamento.md) | As 5 perguntas de segurança para todo refinamento de história |
 
 O código do laboratório fica no repositório privado `kenta-seguranca-sandbox`. O acesso vem por convite do facilitador.

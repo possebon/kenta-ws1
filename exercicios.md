@@ -22,7 +22,7 @@ docker run --rm -p 3000:3000 bkimminich/juice-shop
 
 ## Passo 2 — Três falhas (20 min)
 
-Para cada falha, preencha a ficha (`ficha-falhas.md`) antes de ir para a próxima.
+Para cada falha, preencha a ficha (`ficha-falhas.md`) antes de ir para a próxima. Salve a ficha com o nome `dupla-<N>.md`, com o número da sua dupla. Você entrega esse arquivo no fim do workshop (veja **Entrega da ficha**).
 
 ### Desafio 1 — Entrar como administrador sem saber a senha (~6 min)
 
@@ -73,6 +73,27 @@ Responda em dupla:
 | 5 | | | | |
 | 6 | | | | |
 | 7 | | | | |
+
+---
+
+## Entrega da ficha (até o fim do dia)
+
+Só uma pessoa da dupla faz a entrega. Troque `<N>` pelo número da dupla.
+
+```bash
+cd kenta-seguranca-sandbox
+git switch main && git pull
+git switch -c dupla-<N>/ws1-ficha
+mkdir -p entregas/ws1
+cp <caminho-da-sua-ficha> entregas/ws1/dupla-<N>.md
+git add entregas
+git commit -m "docs: ficha do WS1 da dupla <N>"
+git push -u origin dupla-<N>/ws1-ficha
+```
+
+Depois, no GitHub, abra um Pull Request de `dupla-<N>/ws1-ficha` para `main`. O facilitador comenta no próprio PR.
+
+O repositório do sandbox é privado. Por isso a ficha vai para lá: ela descreve como a Kenta detectaria cada ataque.
 
 ---
 
